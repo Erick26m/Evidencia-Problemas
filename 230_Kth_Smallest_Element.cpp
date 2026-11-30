@@ -1,30 +1,32 @@
 
 class Solution {
 public:
-    // Recorrer el arbol en orden
-    void inorder(TreeNode* nodo, int k, int& contador, int& resultado) {
-        if (nodo == nullptr) {
+    // Recorrer los nodos del arbol en orden
+    void inorder(TreeNode* nodoActual, int posicionBuscada,
+                 int& nodosVisitados, int& valorEncontrado) {
+
+        if (nodoActual == nullptr) {
             return;
         }
 
-        inorder(nodo->left, k, contador, resultado);
+        inorder(nodoActual->left, posicionBuscada, nodosVisitados, valorEncontrado);
 
-        contador++;
+        nodosVisitados++;
 
-        if (contador == k) {
-            resultado = nodo->val;
+        if (nodosVisitados == posicionBuscada) {
+            valorEncontrado = nodoActual->val;
         }
 
-        inorder(nodo->right, k, contador, resultado);
+        inorder(nodoActual->right, posicionBuscada, nodosVisitados, valorEncontrado);
     }
 
-    // Encontrar el numero en la posicion k
-    int kthSmallest(TreeNode* root, int k) {
-        int contador = 0;
-        int resultado = 0;
+    // Encontrar el valor en la posicion indicada
+    int kthSmallest(TreeNode* raiz, int posicionBuscada) {
+        int nodosVisitados = 0;
+        int valorEncontrado = 0;
 
-        inorder(root, k, contador, resultado);
+        inorder(raiz, posicionBuscada, nodosVisitados, valorEncontrado);
 
-        return resultado;
+        return valorEncontrado;
     }
 };
