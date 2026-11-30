@@ -186,7 +186,6 @@ En este video explico cómo resolví el problema 933. Number of Recent Calls uti
 
 El problema consiste en encontrar el número que ocupa la posición `k` entre los valores más pequeños de un árbol binario de búsqueda.
 
-En este tipo de árbol, los valores menores se encuentran a la izquierda y los mayores a la derecha.
 
 ### Solución
 
@@ -194,7 +193,7 @@ Para resolver el problema utilicé un recorrido inorder, porque permite visitar 
 
 Primero creé una función `inorder()` que recibe el nodo actual, la posición `k`, un contador y una variable para guardar el resultado.
 
-La función recorre primero el subárbol izquierdo, después aumenta el contador al visitar el nodo actual y finalmente continúa con el subárbol derecho.
+La función recorre primero el hijo izquierdo, después aumenta el contador al visitar el nodo actual y finalmente continúa con el hijo derecho.
 
 Cuando el contador llega a la posición `k`, guardo el valor del nodo en la variable `resultado`.
 
