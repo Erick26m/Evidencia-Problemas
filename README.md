@@ -256,6 +256,6 @@ En un árbol balanceado, el espacio utilizado es O(log n), mientras que en un á
 
 ### Video explicativo
 
-En este video explico cómo resolví el problema 230. Kth Smallest Element in a BST utilizando un recorrido inorder para encontrar el número que ocupa la posición `k` dentro de un árbol binario de búsqueda.
+En este video explico cómo resolví el problema 230. Kth Smallest Element in a BST utilizando un recorrido inorder.
 
 **Video:** Pendiente de agregar.
