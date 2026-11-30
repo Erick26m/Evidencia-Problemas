@@ -252,7 +252,7 @@ En un árbol balanceado, el espacio utilizado es O(log n), mientras que en un á
 
 **Problema:** https://leetcode.com/problems/kth-smallest-element-in-a-bst/
 
-**Mi solución:** Pendiente de agregar.
+**Mi solución:** https://leetcode.com/problems/kth-smallest-element-in-a-bst/solutions/8629279/solucion-problema-230-by-erickmunoz-8ssd
 
 ### Video explicativo
 
