@@ -173,3 +173,90 @@ En este video explico cómo resolví el problema 933. Number of Recent Calls uti
 
 
 [Ver video explicativo](https://drive.google.com/file/d/1KChex-lP1ltZl2UaK7xh8oGNO3bYNIHz/view?usp=sharing)
+
+## Problema 3: Kth Smallest Element in a BST
+
+**Número:** 230  
+**Dificultad:** Medium  
+**Tema:** Estructuras no lineales  
+**Estructura utilizada:** Árbol binario de búsqueda (BST)  
+**Recorrido utilizado:** Inorder
+
+### Descripción del problema
+
+El problema consiste en encontrar el número que ocupa la posición `k` entre los valores más pequeños de un árbol binario de búsqueda.
+
+En este tipo de árbol, los valores menores se encuentran a la izquierda y los mayores a la derecha.
+
+### Solución
+
+Para resolver el problema utilicé un recorrido inorder, porque permite visitar los valores de un árbol binario de búsqueda de menor a mayor.
+
+Primero creé una función `inorder()` que recibe el nodo actual, la posición `k`, un contador y una variable para guardar el resultado.
+
+La función recorre primero el subárbol izquierdo, después aumenta el contador al visitar el nodo actual y finalmente continúa con el subárbol derecho.
+
+Cuando el contador llega a la posición `k`, guardo el valor del nodo en la variable `resultado`.
+
+Después, en la función `kthSmallest()`, inicializo el contador y el resultado en cero, llamo a la función `inorder()` y finalmente regreso el número encontrado.
+
+### Ejemplo
+
+**Entrada:**
+
+```text
+root = [3,1,4,null,2]
+k = 2
+```
+
+**Recorrido inorder:**
+
+```text
+[1, 2, 3, 4]
+```
+
+**Salida:**
+
+```text
+2
+```
+
+Al recorrer el árbol de menor a mayor, el segundo número que encontramos es el 2, por lo que ese es el resultado.
+
+### Análisis de complejidad
+
+**Función: kthSmallest()**
+
+**Complejidad temporal:**
+
+- **Mejor caso: O(n)**
+- **Caso promedio: O(n)**
+- **Peor caso: O(n)**
+
+En esta implementación, la función `inorder()` recorre todos los nodos del árbol, incluso después de encontrar el número que corresponde a la posición `k`.
+
+Por eso, en los tres casos la complejidad es O(n), donde `n` representa la cantidad de nodos del árbol.
+
+**Complejidad espacial: O(h)**
+
+Se utiliza recursividad para recorrer el árbol, por lo que la memoria adicional depende de su altura `h`.
+
+En un árbol balanceado, el espacio utilizado es O(log n), mientras que en un árbol completamente inclinado puede llegar a O(n).
+
+### Código
+
+[Ver solución en C++](230_Kth_Smallest_Element.cpp)
+
+### Validación en LeetCode
+
+**Mi perfil:** https://leetcode.com/u/ErickMunoz/
+
+**Problema:** https://leetcode.com/problems/kth-smallest-element-in-a-bst/
+
+**Mi solución:** Pendiente de agregar.
+
+### Video explicativo
+
+En este video explico cómo resolví el problema 230. Kth Smallest Element in a BST utilizando un recorrido inorder para encontrar el número que ocupa la posición `k` dentro de un árbol binario de búsqueda.
+
+**Video:** Pendiente de agregar.
