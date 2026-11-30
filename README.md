@@ -258,4 +258,5 @@ En un árbol balanceado, el espacio utilizado es O(log n), mientras que en un á
 
 En este video explico cómo resolví el problema 230. Kth Smallest Element in a BST utilizando un recorrido inorder.
 
-**Video:** https://drive.google.com/file/d/1TZpesQ3onNQI9N7p6R9arlPQpP-o0dCE/view?usp=sharing
+[Ver video explicativo](https://drive.google.com/file/d/1TZpesQ3onNQI9N7p6R9arlPQpP-o0dCE/view?usp=sharing)
+
